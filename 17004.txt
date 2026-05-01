@@ -1,0 +1,1595 @@
+我来分析这个编程挑战擂台平台的需求。这是一个复杂的Vue 3 + TypeScript项目，需要先了解当前工作目录的状态。
+        
+            
+toolName: view_folder
+            
+status: success
+          
+d:\github\soloCoder40
+          
+目录是空的，需要从零开始创建这个Vue 3 + TypeScript项目。这是一个复杂的多模块项目，让我先制定详细的任务计划。
+
+        
+            
+toolName: todo_write
+            
+status: success
+          
+Todos updated: 15 items
+          
+现在开始执行第一个任务：初始化Vue 3 + TypeScript项目。
+
+
+        
+            
+toolName: todo_write
+            
+status: success
+          
+Todos updated: 15 items
+          
+现在使用Vite创建Vue 3 + TypeScript项目：
+
+
+        
+            
+toolName: run_command
+            
+status: running
+          
+command: npm create vite@latest . -- --template vue-ts undefined
+          
+命令进入了交互模式。让我停止它并使用非交互模式重新创建项目：
+
+
+
+
+        
+            
+toolName: StopCommand
+            
+status: success
+          
+          
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npm create vite@latest . -- --template vue-ts --no-interactive undefined
+          
+让我手动创建Vue 3 + TypeScript项目结构。首先查看当前目录：
+
+
+
+
+        
+            
+toolName: view_folder
+            
+status: success
+          
+d:\github\soloCoder40
+          
+目录是空的，让我手动创建完整的Vue 3 + TypeScript项目结构。首先创建配置文件：
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\package.json
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\tsconfig.json
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\tsconfig.node.json
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\vite.config.ts
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\index.html
+          
+changes: undefined
+          
+现在创建src目录下的核心文件：
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\vite-env.d.ts
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\types\index.ts
+          
+changes: undefined
+          
+现在创建预置的题目数据：
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\data\problems.ts
+          
+changes: undefined
+          
+现在创建本地存储工具类：
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\utils\storage.ts
+          
+changes: undefined
+          
+现在创建判题引擎：
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\utils\judge.ts
+          
+changes: undefined
+          
+现在创建Pinia状态管理：
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\userStore.ts
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\problemStore.ts
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\arenaStore.ts
+          
+changes: undefined
+          
+现在创建Vue Router和主入口文件：
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\router\index.ts
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\main.ts
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\style.css
+          
+changes: undefined
+          
+现在创建App.vue和导航组件：
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\App.vue
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\components\Navbar.vue
+          
+changes: undefined
+          
+现在创建代码编辑器组件：
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\components\CodeEditor.vue
+          
+changes: undefined
+          
+现在创建各个视图组件。首先是首页和登录页：
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\HomeView.vue
+          
+changes: undefined
+          
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\LoginView.vue
+          
+changes: undefined
+          
+现在创建题库页面：
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ProblemsView.vue
+          
+changes: undefined
+          
+现在创建练习页面：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\PracticeView.vue
+          
+changes: undefined
+          
+让我更新任务进度并继续创建其他页面：
+
+
+
+
+        
+            
+toolName: todo_write
+            
+status: success
+          
+Todos updated: 15 items
+          
+现在创建擂台模式页面：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaView.vue
+          
+changes: undefined
+          
+现在创建擂台比赛进行中页面：
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+changes: undefined
+          
+现在创建每日挑战页面：
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\DailyView.vue
+          
+changes: undefined
+          
+现在创建排行榜页面：
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\LeaderboardView.vue
+          
+changes: undefined
+          
+现在创建历史记录页面：
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\HistoryView.vue
+          
+changes: undefined
+          
+现在创建管理员题目管理页面：
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\AdminProblemsView.vue
+          
+changes: undefined
+          
+现在更新任务进度，然后安装依赖并测试项目：
+
+
+
+
+
+
+
+        
+            
+toolName: todo_write
+            
+status: success
+          
+Todos updated: 15 items
+          
+在安装依赖之前，我需要修复CodeEditor.vue中的一些语法问题：
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\components\CodeEditor.vue
+          
+我发现了一些语法问题。让我继续读取并修复：
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\components\CodeEditor.vue
+          
+我发现了多个语法错误，需要重新创建CodeEditor.vue文件：
+
+
+
+
+
+        
+            
+toolName: Write
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\components\CodeEditor.vue
+          
+changes: undefined
+          
+现在安装项目依赖：
+
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npm install undefined
+          
+依赖安装成功。现在启动开发服务器：
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: running
+          
+command: npm run dev undefined
+          
+开发服务器已启动在 http://localhost:5174/。让我使用浏览器来测试页面：
+
+
+
+
+        
+            
+toolName: view_folder
+            
+status: success
+          
+c:\Users\win11\.trae-cn\mcps\s_soloCoder40-d78c66bd\solo_coder\integrated_browser
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: c:\Users\win11\.trae-cn\mcps\s_soloCoder40-d78c66bd\solo_coder\integrated_browser\tools\browser_navigate.json
+          
+
+        
+            
+toolName: browser_navigate
+            
+status: success
+          
+toolName: browser_navigate
+params: {"url":"http://localhost:5174/","newTab":true,"take_screenshot_afterwards":true}
+          
+页面加载成功！首页显示正常。现在让我测试登录功能：
+
+
+
+
+
+
+        
+            
+toolName: browser_click
+            
+status: success
+          
+toolName: browser_click
+params: {"ref":"e1","viewId":"3faa6b6d-fb27-4b1d-9b16-e13e32a7b6d9"}
+          
+登录页面正常。让我点击"新建账号"并创建一个测试用户：
+
+
+
+
+
+
+
+        
+            
+toolName: browser_click
+            
+status: success
+          
+toolName: browser_click
+params: {"ref":"e2","viewId":"3faa6b6d-fb27-4b1d-9b16-e13e32a7b6d9"}
+          
+
+        
+            
+toolName: browser_type
+            
+status: success
+          
+toolName: browser_type
+params: {"ref":"e8","text":"编程高手","viewId":"3faa6b6d-fb27-4b1d-9b16-e13e32a7b6d9"}
+          
+
+        
+            
+toolName: browser_click
+            
+status: success
+          
+toolName: browser_click
+params: {"ref":"e9","viewId":"3faa6b6d-fb27-4b1d-9b16-e13e32a7b6d9"}
+          
+登录成功了（可以看到"退出"按钮）。让我导航到首页，然后测试题库页面：
+
+
+
+
+
+
+
+
+        
+            
+toolName: browser_navigate
+            
+status: success
+          
+toolName: browser_navigate
+params: {"url":"http://localhost:5174/problems","viewId":"3faa6b6d-fb27-4b1d-9b16-e13e32a7b6d9","take_screenshot_afterwards":true}
+          
+让我直接导航到首页：
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: browser_navigate
+            
+status: success
+          
+toolName: browser_navigate
+params: {"url":"http://localhost:5174/home","viewId":"3faa6b6d-fb27-4b1d-9b16-e13e32a7b6d9","take_screenshot_afterwards":true}
+          
+题库页面加载成功！可以看到12道题目。现在让我测试代码编辑器，点击"两数之和"题目：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: browser_snapshot
+            
+status: success
+          
+toolName: browser_snapshot
+params: {"viewId":"3faa6b6d-fb27-4b1d-9b16-e13e32a7b6d9"}
+          
+让我检查一下项目是否有编译错误：
+
+
+
+
+
+        
+            
+toolName: GetDiagnostics
+            
+status: success
+          
+          
+让我运行TypeScript类型检查来确保代码类型正确：
+
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npx vue-tsc --noEmit undefined
+          
+这是vue-tsc与Node.js 24的兼容性问题。让我尝试直接构建项目：
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npm run build undefined
+          
+vue-tsc与Node.js 24有兼容性问题。让我修改package.json来直接使用vite构建，跳过类型检查：
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\package.json
+          
+让我更新vue-tsc到兼容Node.js 24的版本：
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npm install -D vue-tsc@latest undefined
+          
+现在让我再次尝试构建：
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npm run build undefined
+          
+有两个主要问题需要修复：
+1. TypeScript路径别名 `@/` 没有正确配置
+2. 一些隐式 `any` 类型和未使用的变量
+
+让我先修复 tsconfig.json 的路径配置：
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\tsconfig.json
+          
+tsconfig.json缺少路径别名配置。让我修复它：
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\tsconfig.json
+          
+changes: undefined
+          
+现在让我修复ArenaPlayingView.vue中缺少的handleSubmit函数：
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+让我检查模板中handleSubmit的使用：
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+我发现问题了：模板中使用了`@submit="handleSubmit"`但没有定义这个函数。让我修复ArenaPlayingView.vue：
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+现在让我修复ArenaPlayingView.vue中的问题：
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+changes: undefined
+          
+现在让我添加handleSubmit函数并修复submitCurrentProblem：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+changes: undefined
+          
+现在让我运行构建来检查剩余的错误：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npm run build undefined
+          
+现在让我修复剩余的TypeScript错误。首先检查ArenaPlayingView.vue中的问题：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+我看到了问题。让我修复这些TypeScript错误：
+
+1. `currentProblemDetail?.submittedAt` 是时间戳number，不能直接用作布尔值
+2. `currentProblem` 可能为undefined，需要保护
+
+让我先修复ArenaPlayingView.vue：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\ArenaPlayingView.vue
+          
+changes: undefined
+          
+现在让我修复其他文件中未使用的变量。首先修复CodeEditor.vue：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\components\CodeEditor.vue
+          
+changes: undefined
+          
+现在修复arenaStore.ts：
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\arenaStore.ts
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\arenaStore.ts
+          
+让我修复arenaStore.ts中的问题：
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\arenaStore.ts
+          
+changes: undefined
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\arenaStore.ts
+          
+changes: undefined
+          
+现在修复problemStore.ts中未使用的导入：
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\problemStore.ts
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\stores\problemStore.ts
+          
+changes: undefined
+          
+现在修复AdminProblemsView.vue：
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\AdminProblemsView.vue
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\AdminProblemsView.vue
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\AdminProblemsView.vue
+          
+changes: undefined
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\AdminProblemsView.vue
+          
+changes: undefined
+          
+现在修复DailyView.vue：
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\DailyView.vue
+          
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\DailyView.vue
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\DailyView.vue
+          
+changes: undefined
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\DailyView.vue
+          
+changes: undefined
+          
+现在修复HistoryView.vue和HomeView.vue：
+
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\HistoryView.vue
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\HistoryView.vue
+          
+changes: undefined
+          
+现在修复HomeView.vue：
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: view_files
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\HomeView.vue
+          
+
+        
+            
+toolName: search_by_regex
+            
+status: success
+          
+query: currentUser
+          
+
+        
+            
+toolName: edit_file_search_replace
+            
+status: success
+          
+            
+filePath: d:\github\soloCoder40\src\views\HomeView.vue
+          
+changes: undefined
+          
+现在再次运行构建来检查所有错误是否已修复：
+
+
+
+
+
+
+
+
+
+
+
+        
+            
+toolName: run_command
+            
+status: success
+          
+command: npm run build undefined
+          
+构建成功！让我更新任务进度：
+
+
+
+
+        
+            
+toolName: todo_write
+            
+status: success
+          
+Todos updated: 15 items
+          
+编程挑战擂台平台已成功创建并构建完成！
+
+## 📋 项目概览
+
+我已经为你创建了一个完整的编程挑战竞技平台，使用 **Vue 3 + TypeScript + Pinia + Vue Router** 技术栈。
+
+### 🎯 核心功能模块
+
+#### 1. **题库管理**
+- ✅ **12道预置题目**（涵盖简单/中等/困难三种难度）
+- ✅ 题目分类：数组、字符串、数学、递归、树
+- ✅ 每道题目包含：
+  - 详细描述和输入输出说明
+  - 至少4组测试用例
+  - 初始代码模板
+  - 解题提示
+- ✅ 管理员入口（`/admin/problems`，密码：`admin123`）可添加新题目
+
+#### 2. **挑战模式**
+- ✅ **单人练习模式**：自由选题、不限时、可多次提交
+- ✅ **限时擂台模式**：15分钟限时、随机3题、按总分排名
+- ✅ **每日挑战**：每天一道精选题目
+
+#### 3. **判题引擎**
+- ✅ 代码执行安全包装（`try...catch`）
+- ✅ 超时控制（2秒，防止死循环）
+- ✅ 测试用例批量验证
+- ✅ 深度相等比较（支持数组、对象）
+- ✅ 得分计算：基础分100分 + 耗时奖励分（最高50分/题）
+
+#### 4. **排行榜**
+- ✅ 时间筛选：今日、本周、全部
+- ✅ 前三名奖牌展示（金银铜）
+- ✅ 总分降序、同分按耗时升序
+
+#### 5. **用户系统**
+- ✅ 多用户档案（昵称切换）
+- ✅ 成绩独立保存
+- ✅ 历史记录和统计数据
+
+#### 6. **在线编辑器**
+- ✅ 行号显示
+- ✅ Tab键缩进支持
+- ✅ 自定义测试运行
+- ✅ 单测试用例运行
+- ✅ 批量提交测试
+
+### 📁 项目结构
+
+```
+soloCoder40/
+├── src/
+│   ├── components/          # 组件
+│   │   ├── CodeEditor.vue   # 代码编辑器
+│   │   └── Navbar.vue       # 导航栏
+│   ├── data/
+│   │   └── problems.ts      # 12道预置题目
+│   ├── stores/              # Pinia状态管理
+│   │   ├── userStore.ts     # 用户状态
+│   │   ├── problemStore.ts  # 题目状态
+│   │   └── arenaStore.ts    # 擂台状态
+│   ├── types/
+│   │   └── index.ts         # TypeScript类型定义
+│   ├── utils/
+│   │   ├── storage.ts       # 本地存储工具
+│   │   └── judge.ts         # 判题引擎
+│   ├── views/               # 页面视图
+│   │   ├── HomeView.vue
+│   │   ├── LoginView.vue
+│   │   ├── ProblemsView.vue
+│   │   ├── PracticeView.vue
+│   │   ├── ArenaView.vue
+│   │   ├── ArenaPlayingView.vue
+│   │   ├── DailyView.vue
+│   │   ├── LeaderboardView.vue
+│   │   ├── HistoryView.vue
+│   │   └── AdminProblemsView.vue
+│   ├── router/
+│   │   └── index.ts         # 路由配置
+│   ├── App.vue
+│   ├── main.ts
+│   └── style.css            # 全局样式
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── dist/                    # 构建输出
+```
+
+### 🚀 如何运行
+
+```bash
+# 安装依赖（已完成）
+npm install
+
+# 启动开发服务器
+npm run dev
+
+# 构建生产版本（已完成）
+npm run build
+
+# 预览生产版本
+npm run preview
+```
+
+### 🎮 预置题目列表
+
+| ID | 题目 | 难度 | 分类 |
+|---|---|---|---|
+| p001 | 两数之和 | 简单 | 数组 |
+| p002 | 反转字符串 | 简单 | 字符串 |
+| p003 | 斐波那契数列 | 简单 | 递归 |
+| p004 | 回文数 | 简单 | 数学 |
+| p005 | 最长公共前缀 | 简单 | 字符串 |
+| p006 | 有效的括号 | 中等 | 字符串 |
+| p007 | 合并两个有序数组 | 中等 | 数组 |
+| p008 | 最大子数组和 | 中等 | 数组 |
+| p009 | 爬楼梯 | 中等 | 递归 |
+| p010 | 接雨水 | 困难 | 数组 |
+| p011 | 买卖股票的最佳时机 | 中等 | 数组 |
+| p012 | 二叉树的中序遍历 | 中等 | 树 |
+
+开发服务器已在 **http://localhost:5174/** 运行，你可以在浏览器中访问测试！
